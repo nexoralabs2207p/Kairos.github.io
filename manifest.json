@@ -1,0 +1,22 @@
+{
+  "name": "Kairos - Guarda tus Momentos",
+  "short_name": "Kairos",
+  "description": "Aplicación para guardar tus momentos día a día de forma innovadora con máxima seguridad",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F1419",
+  "theme_color": "#00D084",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "scripts/Fotos/play.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "scripts/Fotos/play.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

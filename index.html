@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kairos - Guarda tus momentos día a día de forma innovadora con máxima seguridad. Aplicación en fase beta. ¡Descárgala ahora!">
+    <meta name="keywords" content="Kairos, diario digital, app, momentos, seguridad, privacidad">
+    <meta name="author" content="NEXORA">
+    <meta name="theme-color" content="#00D084">
+    <meta property="og:title" content="Kairos - Guarda tus Momentos">
+    <meta property="og:description" content="La aplicación perfecta para guardar tus momentos día a día">
+    <meta property="og:image" content="scripts/Fotos/play.png">
+    <link rel="icon" type="image/x-icon" href="scripts/Fotos/play.png">
+    <link rel="manifest" href="manifest.json">
+    <title>Kairos - Guarda tus Momentos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER/NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>KAIROS</h1>
+            </div>
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#descripcion">Sobre</a>
+                <a href="#caracteristicas">Características</a>
+                <a href="#galeria">Galería</a>
+                <a href="#redes">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO CON BOTÓN PLAY STORE -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="titulo-principal">KAIROS</h1>
+            <p class="subtitulo">Descarga Kairos en Google Play y deja una reseña</p>
+            <p class="beta-badge">Aplicación en fase beta</p>
+            
+            <div class="play-store-container">
+                <a href="https://play.google.com/store/apps/details?id=com.ratatix2207.kairos" 
+                   class="play-store-link" target="_blank">
+                    <img src="scripts/Fotos/play.png" alt="Google Play" class="play-badge">
+                </a>
+            </div>
+
+            <div class="descripcion-corta">
+                <p class="highlight-text">Guarda tus momentos día a día de una forma innovadora</p>
+                <p class="feature-text">🔒 Seguridad para proteger tus entradas</p>
+                <p class="cta-text">¿Qué esperas? ¡Descárgala ahora!</p>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="geometric-shape shape-1"></div>
+            <div class="geometric-shape shape-2"></div>
+            <div class="geometric-shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN GALERÍA CARRUSEL -->
+    <section id="galeria" class="galeria-section">
+        <h2 class="section-title">Explora Kairos</h2>
+        <p class="section-subtitle">Mira cómo se ve nuestra aplicación - Haz clic para ver más</p>
+        
+        <div class="carrusel-container">
+            <div class="carrusel-wrapper">
+                <div class="carrusel-slide active" data-index="0">
+                    <img src="scripts/Fotos/Screenshot_20251103_090234_Kairoseditada (1).jpg" alt="Kairos Screenshot 1">
+                    <div class="carrusel-label">Tu diario digital</div>
+                </div>
+                <div class="carrusel-slide" data-index="1">
+                    <img src="scripts/Fotos/Screenshot_20251103_090238_Kairoseditado.jpg" alt="Kairos Screenshot 2">
+                    <div class="carrusel-label">Momentos guardados</div>
+                </div>
+                <div class="carrusel-slide" data-index="2">
+                    <img src="scripts/Fotos/Screenshot_20251103_090247_Kairoseditado (1).jpg" alt="Kairos Screenshot 3">
+                    <div class="carrusel-label">Interfaz moderna</div>
+                </div>
+                <div class="carrusel-slide" data-index="3">
+                    <img src="scripts/Fotos/Screenshot_20251103_090321_Kairoseditadofinal.jpg" alt="Kairos Screenshot 4">
+                    <div class="carrusel-label">Experiencia única</div>
+                </div>
+            </div>
+            <div class="carrusel-arrow">→</div>
+        </div>
+        
+        <div class="carrusel-indicadores">
+            <span class="indicador active" data-index="0"></span>
+            <span class="indicador" data-index="1"></span>
+            <span class="indicador" data-index="2"></span>
+            <span class="indicador" data-index="3"></span>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CARACTERÍSTICAS -->
+    <section id="caracteristicas" class="caracteristicas-section">
+        <h2 class="section-title">¿Por qué elegir Kairos?</h2>
+        
+        <div class="caracteristicas-grid">
+            <div class="caracteristica-card">
+                <div class="card-icon">📝</div>
+                <h3>Registra tus Momentos</h3>
+                <p>Guarda tu día a día de una manera fácil y divertida. Explora cada recuerdo y revívelos cuando quieras.</p>
+            </div>
+            <div class="caracteristica-card">
+                <div class="card-icon">🔒</div>
+                <h3>Máxima Seguridad</h3>
+                <p>Protege tus entradas con contraseñas que solo tú sabrás. Tu privacidad es nuestra prioridad.</p>
+            </div>
+            <div class="caracteristica-card">
+                <div class="card-icon">✨</div>
+                <h3>Fácil de Usar</h3>
+                <p>Interfaz intuitiva y amigable diseñada para que cualquiera pueda guardar sus momentos sin complicaciones.</p>
+            </div>
+            <div class="caracteristica-card">
+                <div class="card-icon">⚡</div>
+                <h3>Actualizaciones Constantes</h3>
+                <p>Mejoramos continuamente la aplicación con nuevas características y optimizaciones para tu mejor experiencia.</p>
+            </div>
+            <div class="caracteristica-card">
+                <div class="card-icon">💬</div>
+                <h3>Privado y Confidencial</h3>
+                <p>Todos tus momentos son únicamente tuyos. Nadie más puede acceder a tus recuerdos personales.</p>
+            </div>
+            <div class="caracteristica-card">
+                <div class="card-icon">🎨</div>
+                <h3>Diseñado para Ti</h3>
+                <p>Personaliza tu experiencia con temas y opciones adaptadas a tus preferencias y estilo de vida.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DESCRIPCIÓN -->
+    <section id="descripcion" class="descripcion-section">
+        <div class="descripcion-content">
+            <h2>Sobre Kairos</h2>
+            <p>Kairos es una aplicación revolucionaria que te permite guardar tus momentos más preciados día a día. 
+               Con una interfaz innovadora y seguridad de nivel empresarial, Kairos se convierte en tu diario digital perfecto.</p>
+            <p>Ya sea para registrar tus pensamientos, momentos especiales o reflexiones diarias, 
+               Kairos ofrece la mejor experiencia con total privacidad y seguridad.</p>
+            <p><strong>¡Aplicación actualmente en fase beta! Sé de los primeros en experimentar Kairos.</strong></p>
+        </div>
+    </section>
+
+    <!-- SECCIÓN REDES SOCIALES -->
+    <section id="redes" class="redes-section">
+        <h2 class="section-title">Síguenos en Nuestras Redes Sociales</h2>
+        <p class="section-subtitle">Mantente conectado con la comunidad Kairos</p>
+        
+        <div class="redes-container">
+            <a href="https://www.instagram.com/nexora272?igsh=dTA1ZGd1aGMxa25z" 
+               class="red-link instagram" target="_blank">
+                <img src="scripts/Fotos/instagram.png" alt="Instagram Nexora">
+                <span>Síguenos en Instagram</span>
+            </a>
+            <a href="https://www.tiktok.com/@nexora415?_r=1&_t=ZM-91Yselonvh5" 
+               class="red-link tiktok" target="_blank">
+                <img src="scripts/Fotos/tiktok.png" alt="TikTok Nexora">
+                <span>Síguenos en TikTok</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 KAIROS. Todos los derechos reservados.</p>
+            <p>Guarda tus momentos, vive tu historia | <strong>Beta v1.0</strong></p>
+        </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+    
+    <!-- GIF FLOTANTE ANIMADO -->
+    <div class="floating-gif">
+        <img src="scripts/Fotos/jueves1.gif" alt="Animación flotante">
+    </div>
+</body>
+</html>
